@@ -17,7 +17,7 @@ DBPF files use QFS compression (also called RefPack), an LZ77/LZSS compression f
 | [SC4Parser (C#)](https://github.com/Killeroo/SC4Parser/blob/master/SC4Parser/Compression/QFS.cs) | ❌ | ✔ |
 | [dbpf (C)](https://github.com/fbstj/dbpf/blob/c/qfs.c) | ❌ | ✔ |
 | [SC4Mapper 2013 (C)](https://github.com/wouanagaine/SC4Mapper-2013/blob/master/Modules/qfs.c) | ✔ | ✔ |
-| [Sc4D Wiki (PHP)](https://www.wiki.sc4devotion.com/index.php?title=DBPF_Source_Code) |  | ✔ |
+| [Sc4D Wiki (PHP)](https://www.wiki.sc4devotion.com/index.php?title=DBPF_Source_Code) | ❌ | ✔ |
 | [godbpf (Go)](https://github.com/marcboudreau/godbpf/blob/master/qfs/qfs.go) | ✔ | ✔ |
 | [RefPack (C++)](http://wiki.niotso.org/RefPack#Naming%20Notes) | ✔ | ✔ |
 | [dbpf (C++)](http://www.moreawesomethanyou.com/smf/index.php/topic,8279.0.html) | ✔ | ✔ |

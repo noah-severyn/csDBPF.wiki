@@ -1,4 +1,4 @@
-# Other DBPF Libraries
+# DBPF Libraries
 In the SC4 modding world, code was rarely posted or shared publicly so it was common for creators making a new tool to write their own DBPF library with the functionality they needed. Each library thus will have varying amounts of implementation depending on the author's specific needs. For an explanation on the DBPF file implementation, refer to the SC4D Wiki article [DBPF](https://www.wiki.sc4devotion.com/index.php?title=DBPF) Below is a list of publicly available libraries that I know of:
 - [scdbpf (Scala)](https://github.com/memo33/scdbpf)
 - [jDBPFX (Java)](https://github.com/memo33/jDBPFX). Derived from [sc4dbpf4j (Java)](https://sourceforge.net/projects/sc4dbpf4j/).

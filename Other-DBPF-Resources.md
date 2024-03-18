@@ -3,11 +3,12 @@ In the SC4 modding world, code was rarely posted or shared publicly so it was co
 - [scdbpf (Scala)](https://github.com/memo33/scdbpf)
 - [jDBPFX (Java)](https://github.com/memo33/jDBPFX). Derived from [sc4dbpf4j (Java)](https://sourceforge.net/projects/sc4dbpf4j/).
 - [godbpf (Go)](https://github.com/marcboudreau/godbpf)
-- [dbpf (Python)](https://github.com/fbstj/dbpf) (also stale C#, c, ... branches; most are far from complete)
+- [dbpf (Python)](https://github.com/fbstj/dbpf)
 - [DBPF_Source_Code (PHP)](https://www.wiki.sc4devotion.com/index.php?title=DBPF_Source_Code)
 - [sc4 (Javascript)](https://github.com/sebamarynissen/sc4)
 - [DBPFSharp (C#)](https://github.com/0xC0000054/DBPFSharp)
 - [Simreader (Java)](https://github.com/Redned235/SimReader)
+- [dbpf-d (D)](https://github.com/chances/dbpf-d)
 
 # QFS/RefPack/LZ77 Compression Libraries
 DBPF files use QFS compression (also called RefPack), an LZ77/LZSS compression format, for many of their subfiles. This is a propriarity format used in many EA games of this time period, and the exact implementation details can vary for different games. Refer to the Niotso Wiki article [RefPack](http://wiki.niotso.org/RefPack) for an overview of this format, and the SC4D Wiki article [DBPF Compression](https://www.wiki.sc4devotion.com/index.php?title=DBPF_Compression) for the specific details of this algorithm as implemented in SC4. 

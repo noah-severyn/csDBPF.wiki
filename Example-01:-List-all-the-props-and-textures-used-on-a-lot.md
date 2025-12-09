@@ -1,3 +1,6 @@
+> [!WARNING] 
+> These code snippets are very outdated. Do not use them. (Dec 2025)
+
 # Summary
 The standard DBPFFile constructor requires the full path of the file. We then grab the list of entries and iterate over it to look for Exemplar type entries only. Once we have an Exemplar entry, decode it. The output is a collection of properties. Examine these properties for those of type [LotConfigPropertyLotObjectData](https://www.wiki.sc4devotion.com/index.php?title=LotConfigPropertyLotObject) (ID: 0x88edc900 thru 0x88edce00). Rep 13 (the 13th value) of this type property is a reference to the instance id (IID) of the item used on the lot. We'll add these to a Dictionary, `listOfRep13IIDs`.
 
